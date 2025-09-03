@@ -1,25 +1,40 @@
-import React from 'react';
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+
+// Pages
+import Home from "./components/home";
+import TodoList from "./components/todoList";
+import LoginForm from "./components/loginForm";
+import Signup from "./components/signup";
+
+// Sidebar
+import Sidebar from "./components/sidebar";
 
 function App() {
+  const handleLogin = (user: { email: string; password: string }) => {
+    alert(`Welcome, ${user.email}!`);
+  };
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router>
+      <div className="flex h-screen">
+        {/* Sidebar */}
+        <Sidebar />
+
+        {/* Main content */}
+        <div className="flex-1 overflow-auto">
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/todos" element={<TodoList />} />
+            <Route path="/login" element={<LoginForm onLogin={handleLogin} />} />
+            <Route path="/signup" element={<Signup />} />
+            <Route path="/about" element={<h2 className="p-6">About Page</h2>} />
+            <Route path="/contact" element={<h2 className="p-6">Contact Page</h2>} />
+            <Route path="/forgot-password" element={<h2 className="p-6">Reset your password</h2>} />
+          </Routes>
+        </div>
+      </div>
+    </Router>
   );
 }
 
