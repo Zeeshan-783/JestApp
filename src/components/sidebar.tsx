@@ -58,7 +58,7 @@ export default function Sidebar() {
             </button>
           </div>
 
-          {/* Navigation Items */}
+          {/* Navigation Items  gf*/}
       <ul className="flex flex-col gap-2 px-2">
   {navItems.map((item) => {
     const Icon = item.icon;
