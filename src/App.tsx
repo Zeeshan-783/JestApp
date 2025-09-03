@@ -6,6 +6,7 @@ import Home from "./components/home";
 import TodoList from "./components/todoList";
 import LoginForm from "./components/loginForm";
 import Signup from "./components/signup";
+import Contact from "./components/contact";
 
 // Sidebar
 import Sidebar from "./components/sidebar";
@@ -29,7 +30,7 @@ function App() {
             <Route path="/login" element={<LoginForm onLogin={handleLogin} />} />
             <Route path="/signup" element={<Signup />} />
             <Route path="/about" element={<h2 className="p-6">About Page</h2>} />
-            <Route path="/contact" element={<h2 className="p-6">Contact Page</h2>} />
+            <Route path="/contact" element={<Contact/>} />
             <Route path="/forgot-password" element={<h2 className="p-6">Reset your password</h2>} />
           </Routes>
         </div>

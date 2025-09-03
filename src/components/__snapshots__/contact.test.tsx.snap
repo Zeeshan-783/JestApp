@@ -1,0 +1,42 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Contact Page renders contact form (snapshot) 1`] = `
+<DocumentFragment>
+  <div
+    class="p-6 bg-gray-100 rounded-lg shadow-md w-[400px] mx-auto mt-10"
+  >
+    <h2
+      class="text-2xl font-bold mb-4"
+    >
+      Contact Us
+    </h2>
+    <form
+      class="space-y-3"
+    >
+      <input
+        class="border p-2 w-full rounded"
+        name="name"
+        placeholder="Name"
+        value=""
+      />
+      <input
+        class="border p-2 w-full rounded"
+        name="email"
+        placeholder="Email"
+        value=""
+      />
+      <textarea
+        class="border p-2 w-full rounded"
+        name="message"
+        placeholder="Message"
+      />
+      <button
+        class="bg-blue-600 text-white px-4 py-2 rounded"
+        type="submit"
+      >
+        Send
+      </button>
+    </form>
+  </div>
+</DocumentFragment>
+`;
